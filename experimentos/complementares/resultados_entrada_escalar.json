@@ -1,0 +1,40 @@
+{
+  "variante": {
+    "matricula": "202510104",
+    "gap": 6,
+    "k": 3,
+    "semente": 509498
+  },
+  "hiperparametros": {
+    "d_modelo": 32,
+    "n_cabecas": 2,
+    "n_camadas": 2,
+    "d_ff": 64,
+    "epocas": 30,
+    "lr": 0.003,
+    "tamanho_lote": 128
+  },
+  "comprimento": 16,
+  "entrada": "a=1,b=2,c=3,M=4; Linear(1,32) aprendida",
+  "posicao": "senoidal; leitura no M; adaptação do modelo do repositório",
+  "execucoes": [
+    {
+      "semente": 509498,
+      "acuracia": 1.0
+    },
+    {
+      "semente": 509499,
+      "acuracia": 1.0
+    },
+    {
+      "semente": 509500,
+      "acuracia": 1.0
+    }
+  ],
+  "media": 1.0,
+  "ambiente": {
+    "python": "3.13.5",
+    "torch": "2.12.1",
+    "threads": 4
+  }
+}

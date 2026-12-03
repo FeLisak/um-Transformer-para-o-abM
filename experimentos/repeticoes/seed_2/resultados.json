@@ -1,0 +1,139 @@
+{
+  "matricula": "202510104",
+  "variante": {
+    "matricula": "202510104",
+    "gap": 6,
+    "k": 3,
+    "semente": 509498
+  },
+  "hiperparametros": {
+    "d_modelo": 32,
+    "n_cabecas": 2,
+    "n_camadas": 2,
+    "d_ff": 64,
+    "epocas": 30,
+    "lr": 0.003,
+    "tamanho_lote": 128,
+    "rnn_d_oculto": 96,
+    "lstm_d_oculto": 48,
+    "escalas": [
+      0.1,
+      0.3,
+      3.0
+    ]
+  },
+  "dados": {
+    "acaso": 0.3333,
+    "regra_maioria_acc": 0.4625,
+    "fracao_teste_no_treino": 0.0
+  },
+  "completo": {
+    "params": 17379,
+    "acc": 1.0,
+    "perda_final": 0.0
+  },
+  "sem_posicao": {
+    "acc": 0.46,
+    "concordancia_com_maioria": 0.925
+  },
+  "escala": {
+    "0.0": 0.46,
+    "0.1": 0.469,
+    "0.3": 1.0,
+    "1.0": 1.0,
+    "3.0": 1.0
+  },
+  "posicoes_nao_vistas": {
+    "corte": 11,
+    "acc_vistas": 1.0,
+    "acc_nao_vistas": 0.3425
+  },
+  "atencao_no_alvo": {
+    "camada0_cabeca0": 0.1213,
+    "camada0_cabeca1": 0.0914,
+    "camada1_cabeca0": 0.907,
+    "camada1_cabeca1": 0.9621,
+    "uniforme": 0.0625
+  },
+  "troca": {
+    "completo": {
+      "segue_troca": 1.0,
+      "muda_controle": 0.0
+    },
+    "sem_posicao": {
+      "segue_troca": 0.455,
+      "muda_controle": 0.252
+    }
+  },
+  "rnn": {
+    "transformer": {
+      "params": 17379,
+      "acc": 1.0,
+      "por_distancia": {
+        "0-4": null,
+        "5-9": 1.0,
+        "10+": 1.0
+      }
+    },
+    "rnn": {
+      "params": 12899,
+      "acc": 1.0,
+      "por_distancia": {
+        "0-4": null,
+        "5-9": 1.0,
+        "10+": 1.0
+      }
+    },
+    "lstm": {
+      "params": 16019,
+      "acc": 1.0,
+      "por_distancia": {
+        "0-4": null,
+        "5-9": 1.0,
+        "10+": 1.0
+      }
+    }
+  },
+  "longo": {
+    "comprimento": 40,
+    "transformer": {
+      "acc": 1.0,
+      "por_distancia": {
+        "0-9": 1.0,
+        "10-19": 1.0,
+        "20-29": 1.0,
+        "30+": 1.0
+      }
+    },
+    "rnn": {
+      "acc": 0.341,
+      "por_distancia": {
+        "0-9": 0.3529,
+        "10-19": 0.3719,
+        "20-29": 0.3031,
+        "30+": 0.3412
+      }
+    },
+    "lstm": {
+      "acc": 0.923,
+      "por_distancia": {
+        "0-9": 0.8914,
+        "10-19": 0.9266,
+        "20-29": 0.9216,
+        "30+": 0.9324
+      }
+    },
+    "regra_maioria_acc": 0.4065
+  },
+  "execucao": {
+    "repeticao": 2,
+    "semente_dados": 509498,
+    "semente_treinamento_base": 509500,
+    "regra_semente": "semente_dados + repeticao + offset original do experimento"
+  },
+  "ambiente": {
+    "python": "3.13.5",
+    "torch": "2.12.1",
+    "minutos": 2.7
+  }
+}

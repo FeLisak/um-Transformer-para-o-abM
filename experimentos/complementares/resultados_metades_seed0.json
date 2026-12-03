@@ -1,0 +1,18 @@
+{
+  "repeticao": 0,
+  "semente": 509539,
+  "acc_total": 0.326,
+  "criterio": "ordenação estável por distância ao fim; duas metades de 1000",
+  "perto": 0.322,
+  "longe": 0.33,
+  "n_perto": 1000,
+  "n_longe": 1000,
+  "intervalo_perto": [
+    6,
+    22
+  ],
+  "intervalo_longe": [
+    22,
+    39
+  ]
+}

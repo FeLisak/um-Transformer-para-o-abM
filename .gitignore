@@ -1,0 +1,31 @@
+# Python: bytecode e caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter: cópias automáticas e arquivos locais
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Variáveis e configurações locais com segredos
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Arquivos do macOS
+.DS_Store
+._*
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+*.swp
+*.swo
+*~
